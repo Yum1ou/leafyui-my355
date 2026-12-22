@@ -1,0 +1,7 @@
+/target
+/build
+*.qoi.tmp
+__pycache__/
+.leafyui/config/
+.leafyui/data/
+.leafyui/logs/
